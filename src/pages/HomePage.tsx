@@ -16,7 +16,7 @@ export default function HomePage() {
           title="No more sweaty back after a drive."
           description="Built-in fans in the seat and backrest pull air through the seat, so the parts of you touching the seat stay dry, even after the car has been baking in the sun."
           stats={[]}
-          imageSrc="https://cdn.shopify.com/s/files/1/1021/3369/4769/files/147963e5-8f48-4155-a45c-60ecdd08b960.jpg"
+          imageSrc="https://cdn.shopify.com/s/files/1/1021/3369/4769/files/147963e5-8f48-4155-a45c-60ecdd08b960.jpg?_wi=1"
           imageAlt="CalmCruise Ventilated Seat Cover"
           galleryImages={[
             "https://cdn.shopify.com/s/files/1/1021/3369/4769/files/147963e5-8f48-4155-a45c-60ecdd08b960.jpg",
@@ -159,7 +159,7 @@ export default function HomePage() {
               description: "Built-in fans in the seat and backrest move air where you actually sweat, keeping you dry even on 40°C days.",
               meta: "Ventilated Tech",
               href: "#pricing-line-columns",
-              imageSrc: "https://cdn.shopify.com/s/files/1/1021/3369/4769/files/147963e5-8f48-4155-a45c-60ecdd08b960.jpg",
+              imageSrc: "https://cdn.shopify.com/s/files/1/1021/3369/4769/files/147963e5-8f48-4155-a45c-60ecdd08b960.jpg?_wi=2",
               imageAlt: "Built-in Dual Fans Ventilated Seat Cover"
             },
             {
