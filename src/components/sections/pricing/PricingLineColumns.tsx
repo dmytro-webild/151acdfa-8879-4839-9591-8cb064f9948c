@@ -11,6 +11,7 @@ type Plan = {
   name: string;
   price: string;
   period?: string;
+  label?: string;
   description?: string;
   features: string[];
   cta: { text: string; href: string };
@@ -70,16 +71,23 @@ const PricingLineColumns = ({ title, items, ariaLabel, className }: PricingLineC
                 transition={{ duration: kit.slow, ease: kit.ease, delay: 0.2 + (index % 4) * 0.12 }}
                 className={cn("absolute inset-x-0 -top-px origin-left", plan.featured ? "h-1 bg-accent" : "h-px bg-foreground/40")}
               />
-              <div className="flex items-start justify-between gap-4">
-                <h3 className="min-w-0 text-[length:var(--text-h3)] leading-[1.1] [overflow-wrap:anywhere]">{plan.name}</h3>
-                {plan.featured && (
-                  <div aria-hidden="true" className="mt-[0.2em] grid size-[0.9rem] shrink-0 grid-cols-2 grid-rows-2">
-                    <div className="bg-accent" />
-                    <div />
-                    <div />
-                    <div className="bg-accent" />
-                  </div>
+              <div className="flex flex-col items-start gap-2">
+                {plan.label && (
+                  <span className="inline-block rounded border border-accent bg-accent/15 px-3 py-1 font-[family-name:var(--font-heading)] text-[length:var(--text-small)] font-bold uppercase tracking-wider text-accent-foreground">
+                    {plan.label}
+                  </span>
                 )}
+                <div className="flex w-full items-start justify-between gap-4">
+                  <h3 className="min-w-0 text-[length:var(--text-h3)] leading-[1.1] [overflow-wrap:anywhere]">{plan.name}</h3>
+                  {plan.featured && (
+                    <div aria-hidden="true" className="mt-[0.2em] grid size-[0.9rem] shrink-0 grid-cols-2 grid-rows-2">
+                      <div className="bg-accent" />
+                      <div />
+                      <div />
+                      <div className="bg-accent" />
+                    </div>
+                  )}
+                </div>
               </div>
               <div className="mt-[clamp(1rem,3vw,2.5rem)] flex flex-wrap items-baseline gap-x-2 gap-y-1">
                 <p className="whitespace-nowrap font-[family-name:var(--font-heading)] text-[length:min(calc(var(--text-h1)*1.4),20cqi)] uppercase leading-none tabular-nums [font-weight:var(--heading-weight)]">{plan.price}</p>
