@@ -11,40 +11,40 @@ export default function Layout() {
           navItems={[
             {
               name: "Home",
-              href: "#home"
+              href: "/"
             },
             {
-              name: "Seat Packages",
-              href: "#pricing-line-columns"
+              name: "Seat Cover Page",
+              href: "/products/ventilated-seat-cover"
+            },
+            {
+              name: "Packages",
+              href: "/#pricing-line-columns"
             },
             {
               name: "Add-ons",
-              href: "#services"
+              href: "/#services"
             },
             {
               name: "Features",
-              href: "#features"
+              href: "/#features"
             },
             {
               name: "Shipping",
-              href: "#shipping-policy"
-            },
-            {
-              name: "Returns",
-              href: "#returns-policy"
+              href: "/#shipping-policy"
             },
             {
               name: "FAQ",
-              href: "#faq-highlight-rows"
+              href: "/#faq-highlight-rows"
             },
             {
               name: "Contact",
-              href: "#contact"
+              href: "/#contact"
             }
           ]}
           cta={{
             text: "Buy 1 Seat — A$159",
-            href: "https://calmcruise.store/products/ventilated-seat-cover"
+            href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796151836977:1"
           }}
           socials={[]}
         />
@@ -60,24 +60,28 @@ export default function Layout() {
               title: "Shop Covers & Add-ons",
               links: [
                 {
+                  text: "CalmCruise™ Product Page",
+                  href: "/products/ventilated-seat-cover"
+                },
+                {
                   text: "1 Seat Cover — A$159",
-                  href: "https://calmcruise.store/products/ventilated-seat-cover"
+                  href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796151836977:1"
                 },
                 {
                   text: "2 Seats Cover — A$289 (Save A$29)",
-                  href: "https://calmcruise.store/products/ventilated-seat-cover"
+                  href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796151869745:1"
                 },
                 {
                   text: "Memory Foam Headrest Pillow — A$49.95",
-                  href: "https://calmcruise.store/products/memory-foam-headrest-pillow"
+                  href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796535288113:1"
                 },
                 {
                   text: "Seat Gap Organiser — A$59.95",
-                  href: "https://calmcruise.store/products/seat-gap-organiser"
+                  href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796535419185:1"
                 },
                 {
                   text: "Record Player Vent Diffuser — A$34.95",
-                  href: "https://calmcruise.store/products/record-player-vent-diffuser"
+                  href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796535550257:1"
                 }
               ]
             },
@@ -86,19 +90,19 @@ export default function Layout() {
               links: [
                 {
                   text: "Shipping Policy",
-                  href: "#shipping-policy"
+                  href: "/#shipping-policy"
                 },
                 {
                   text: "Returns & Refund Guarantee",
-                  href: "#returns-policy"
+                  href: "/#returns-policy"
                 },
                 {
                   text: "Frequently Asked Questions",
-                  href: "#faq-highlight-rows"
+                  href: "/#faq-highlight-rows"
                 },
                 {
                   text: "Contact Support",
-                  href: "#contact"
+                  href: "/#contact"
                 }
               ]
             },
@@ -111,27 +115,27 @@ export default function Layout() {
                 },
                 {
                   text: "Australia-Wide Tracked Shipping",
-                  href: "#shipping-policy"
+                  href: "/#shipping-policy"
                 },
                 {
                   text: "30-Day Money Back Guarantee",
-                  href: "#returns-policy"
+                  href: "/#returns-policy"
                 }
               ]
             }
           ]}
           credit={{
             text: "© 2026 CalmCruise Australia. All prices in AUD.",
-            href: "#home"
+            href: "/"
           }}
           legalLinks={[
             {
               text: "Shipping Policy",
-              href: "#shipping-policy"
+              href: "/#shipping-policy"
             },
             {
               text: "Returns Policy",
-              href: "#returns-policy"
+              href: "/#returns-policy"
             }
           ]}
         />
@@ -146,7 +150,7 @@ export default function Layout() {
           </div>
         </div>
         <a
-          href="https://calmcruise.store/products/ventilated-seat-cover"
+          href="https://m64y-y75gyx-9u.myshopify.com/cart/57796151836977:1"
           className="btn-primary py-2.5 px-4 text-xs font-bold bg-sky-600 hover:bg-sky-500 text-white rounded shadow-md shrink-0"
         >
           Buy Now — A$159
