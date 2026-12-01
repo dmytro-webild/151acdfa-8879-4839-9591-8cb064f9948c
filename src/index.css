@@ -9,14 +9,14 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #ff7a1a;
-  --primary-cta-text: #0d0b0a;
-  --secondary-cta: #f3f1f0;
-  --secondary-cta-text: #32302f;
-  --background-accent: #ff7a1a;
+  --primary-cta: #0284c7;
+  --primary-cta-text: #ffffff;
+  --secondary-cta: #e0f2fe;
+  --secondary-cta-text: #0369a1;
+  --background-accent: #38bdf8;
 
   --background: #ffffff;
-  --foreground: #32302f;
+  --foreground: #0f172a;
   --card: #ffffff;
   --card-foreground: var(--foreground);
   --popover: var(--card);
@@ -25,16 +25,16 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #f3f1f0;
-  --muted-foreground: #64605d;
-  --accent: var(--background-accent);
-  --accent-foreground: #0d0b0a;
-  --deep: #0d0b0a;
+  --muted: #f0f9ff;
+  --muted-foreground: #475569;
+  --accent: #e0f2fe;
+  --accent-foreground: #0369a1;
+  --deep: #0f172a;
   --deep-foreground: #ffffff;
   --destructive: #d92d20;
   --destructive-foreground: #ffffff;
-  --border: #e7e4e2;
-  --input: #f2f2f2;
+  --border: #bae6fd;
+  --input: #f8fafc;
   --ring: var(--primary-cta);
 
   --font-heading: "Anton", Impact, "Arial Narrow", sans-serif;
