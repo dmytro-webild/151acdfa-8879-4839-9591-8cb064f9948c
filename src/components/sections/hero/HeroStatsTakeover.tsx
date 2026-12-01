@@ -44,6 +44,7 @@ type HeroStatsTakeoverProps = {
   highlight?: { label: string; value?: string; date?: string };
   primaryButton?: Button;
   secondaryButton?: Button;
+  productPageLink?: Button;
   trustBarText?: string;
   installSteps?: InstallStep[];
   loader?: boolean;
@@ -70,6 +71,7 @@ const HeroStatsTakeover = ({
   highlight,
   primaryButton,
   secondaryButton,
+  productPageLink,
   trustBarText = "Free tracked shipping Australia-wide · 30-day returns · Secure checkout",
   installSteps = DEFAULT_INSTALL_STEPS,
   loader = true,
@@ -271,6 +273,15 @@ const HeroStatsTakeover = ({
                   {secondaryButton && (
                     <a href={secondaryButton.href} className="btn-secondary group">
                       <NickhoRollLabel text={secondaryButton.text} />
+                    </a>
+                  )}
+                  {productPageLink && (
+                    <a
+                      href={productPageLink.href}
+                      className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg border border-sky-400/40 bg-sky-950/70 hover:bg-sky-900/90 text-sky-200 hover:text-white text-xs font-bold transition-all shadow-sm"
+                    >
+                      <span>{productPageLink.text}</span>
+                      <span aria-hidden="true">→</span>
                     </a>
                   )}
                 </motion.div>

@@ -26,11 +26,15 @@ export default function HomePage() {
           ]}
           primaryButton={{
             text: "Buy 1 Seat — A$159",
-            href: "https://calmcruise.store/products/ventilated-seat-cover"
+            href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796151836977:1"
           }}
           secondaryButton={{
             text: "Buy 2 Seats — A$289",
-            href: "https://calmcruise.store/products/ventilated-seat-cover"
+            href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796151869745:1"
+          }}
+          productPageLink={{
+            text: "View Full Product Page",
+            href: "/products/ventilated-seat-cover"
           }}
           trustBarText="Free tracked shipping Australia-wide · 30-day returns · Secure checkout"
           installSteps={[
@@ -77,7 +81,7 @@ export default function HomePage() {
               ],
               cta: {
                 text: "Buy 1 Seat — A$159",
-                href: "https://calmcruise.store/products/ventilated-seat-cover"
+                href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796151836977:1"
               },
               featured: false
             },
@@ -97,7 +101,7 @@ export default function HomePage() {
               ],
               cta: {
                 text: "Buy 2 Seats — A$289",
-                href: "https://calmcruise.store/products/ventilated-seat-cover"
+                href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796151869745:1"
               },
               featured: true
             }
@@ -119,7 +123,7 @@ export default function HomePage() {
               badge: "Summer Comfort",
               cta: {
                 text: "Buy Pillow — A$49.95",
-                href: "https://calmcruise.store/products/memory-foam-headrest-pillow"
+                href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796535288113:1"
               }
             },
             {
@@ -131,7 +135,7 @@ export default function HomePage() {
               badge: "Cabin Essential",
               cta: {
                 text: "Buy Organiser — A$59.95",
-                href: "https://calmcruise.store/products/seat-gap-organiser"
+                href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796535419185:1"
               }
             },
             {
@@ -143,7 +147,7 @@ export default function HomePage() {
               badge: "Popular Gift",
               cta: {
                 text: "Buy Diffuser — A$34.95",
-                href: "https://calmcruise.store/products/record-player-vent-diffuser"
+                href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796535550257:1"
               }
             }
           ]}
@@ -327,7 +331,7 @@ export default function HomePage() {
           ]}
           cta={{
             text: "Buy 1 Seat — A$159",
-            href: "https://calmcruise.store/products/ventilated-seat-cover"
+            href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796151836977:1"
           }}
         />
       </div>
