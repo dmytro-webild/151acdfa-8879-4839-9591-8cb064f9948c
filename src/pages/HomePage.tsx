@@ -16,15 +16,21 @@ export default function HomePage() {
           title="No more sweaty back after a drive."
           description="Built-in fans in the seat and backrest pull air through the seat, so the parts of you touching the seat stay dry, even after the car has been baking in the sun."
           stats={[]}
-          imageSrc="https://img.b2bpic.net/free-photo/beige-interior-decoration-luxurious-car_181624-25274.jpg?_wi=1"
-          imageAlt="CalmCruise Ventilated Seat Cover in modern car interior"
+          imageSrc="https://cdn.shopify.com/s/files/1/1021/3369/4769/files/147963e5-8f48-4155-a45c-60ecdd08b960.jpg"
+          imageAlt="CalmCruise Ventilated Seat Cover"
+          galleryImages={[
+            "https://cdn.shopify.com/s/files/1/1021/3369/4769/files/147963e5-8f48-4155-a45c-60ecdd08b960.jpg",
+            "https://cdn.shopify.com/s/files/1/1021/3369/4769/files/429e73bc-8cb6-4488-bd43-6284c63fd8ec.jpg",
+            "https://cdn.shopify.com/s/files/1/1021/3369/4769/files/076765bf-30d1-486c-bb80-191c117ff311.jpg",
+            "https://cdn.shopify.com/s/files/1/1021/3369/4769/files/0506712b-e756-461e-a6db-9b24a683bb1d.jpg"
+          ]}
           primaryButton={{
             text: "Buy 1 Seat — A$159",
-            href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796151836977:1"
+            href: "https://calmcruise.store/products/ventilated-seat-cover"
           }}
           secondaryButton={{
             text: "Buy 2 Seats — A$289",
-            href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796151869745:1"
+            href: "https://calmcruise.store/products/ventilated-seat-cover"
           }}
           trustBarText="Free tracked shipping Australia-wide · 30-day returns · Secure checkout"
           installSteps={[
@@ -71,7 +77,7 @@ export default function HomePage() {
               ],
               cta: {
                 text: "Buy 1 Seat — A$159",
-                href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796151836977:1"
+                href: "https://calmcruise.store/products/ventilated-seat-cover"
               },
               featured: false
             },
@@ -91,7 +97,7 @@ export default function HomePage() {
               ],
               cta: {
                 text: "Buy 2 Seats — A$289",
-                href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796151869745:1"
+                href: "https://calmcruise.store/products/ventilated-seat-cover"
               },
               featured: true
             }
@@ -105,39 +111,39 @@ export default function HomePage() {
           description="Essential cabin accessories built to keep your vehicle organized, comfortable, and fresh during hot Australian summer heat."
           items={[
             {
-              title: "Memory Foam Headrest Pillow",
+              title: "CalmCruise Memory Foam Headrest Pillow",
               price: "A$49.95",
               description: "Ergonomic memory foam neck support wrapped in breathable cooling mesh fabric to relieve neck strain.",
-              imageSrc: "https://img.b2bpic.net/free-photo/black-interior-details-modern-luxury-car_181624-33049.jpg?_wi=1",
-              imageAlt: "Memory foam pillow support for car seat headrest",
+              imageSrc: "https://cdn.shopify.com/s/files/1/1021/3369/4769/files/87e8e7ae-dad7-4bd6-a052-a338e7a1bbf8.png",
+              imageAlt: "CalmCruise Memory Foam Headrest Pillow",
               badge: "Summer Comfort",
               cta: {
                 text: "Buy Pillow — A$49.95",
-                href: "#contact"
+                href: "https://calmcruise.store/products/memory-foam-headrest-pillow"
               }
             },
             {
-              title: "Seat Gap Organiser",
+              title: "CalmCruise Seat Gap Organiser (Driver + Passenger)",
               price: "A$59.95",
               description: "Stops phones, coins, and keys from slipping down the seat gap while providing handy bottle holders.",
-              imageSrc: "https://img.b2bpic.net/free-photo/beige-interior-decoration-luxurious-car_181624-25274.jpg?_wi=2",
-              imageAlt: "Car seat storage organiser between front seats",
+              imageSrc: "https://cdn.shopify.com/s/files/1/1021/3369/4769/files/88980af9-928c-4da7-89f4-22519ee23877.jpg",
+              imageAlt: "CalmCruise Seat Gap Organiser (Driver + Passenger)",
               badge: "Cabin Essential",
               cta: {
                 text: "Buy Organiser — A$59.95",
-                href: "#contact"
+                href: "https://calmcruise.store/products/seat-gap-organiser"
               }
             },
             {
-              title: "Record Player Vent Diffuser",
+              title: "CalmCruise Record Player Vent Diffuser",
               price: "A$34.95",
               description: "Retro turntable diffuser that spins with your car's AC airflow to keep your interior smelling crisp.",
-              imageSrc: "https://img.b2bpic.net/free-photo/person-traveling-by-electric-car_23-2149362849.jpg?_wi=1",
-              imageAlt: "Record player vent diffuser on car AC vent",
+              imageSrc: "https://cdn.shopify.com/s/files/1/1021/3369/4769/files/1617529925100.jpg",
+              imageAlt: "CalmCruise Record Player Vent Diffuser",
               badge: "Popular Gift",
               cta: {
                 text: "Buy Diffuser — A$34.95",
-                href: "#contact"
+                href: "https://calmcruise.store/products/record-player-vent-diffuser"
               }
             }
           ]}
@@ -153,32 +159,32 @@ export default function HomePage() {
               description: "Built-in fans in the seat and backrest move air where you actually sweat, keeping you dry even on 40°C days.",
               meta: "Ventilated Tech",
               href: "#pricing-line-columns",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-perforated-fabric_23-2149894419.jpg",
-              imageAlt: "Perforated breathable mesh fabric"
+              imageSrc: "https://cdn.shopify.com/s/files/1/1021/3369/4769/files/147963e5-8f48-4155-a45c-60ecdd08b960.jpg",
+              imageAlt: "Built-in Dual Fans Ventilated Seat Cover"
             },
             {
               title: "12V Socket Power — No Tools Required",
               description: "Plugs straight into your vehicle's 12V socket. No installation tools or wiring needed.",
               meta: "Plug & Play",
               href: "#pricing-line-columns",
-              imageSrc: "https://img.b2bpic.net/free-photo/black-interior-details-modern-luxury-car_181624-33049.jpg?_wi=2",
-              imageAlt: "Car interior seats"
+              imageSrc: "https://cdn.shopify.com/s/files/1/1021/3369/4769/files/429e73bc-8cb6-4488-bd43-6284c63fd8ec.jpg",
+              imageAlt: "12V Plug and Play Power"
             },
             {
               title: "Straps on in 2 Minutes",
               description: "Quick-strap system secures over headrests and seat bases. Stays put on leather or cloth seats.",
               meta: "2-Min Setup",
               href: "#pricing-line-columns",
-              imageSrc: "https://img.b2bpic.net/free-photo/person-traveling-by-electric-car_23-2149362849.jpg?_wi=2",
-              imageAlt: "Driving with seat cover"
+              imageSrc: "https://cdn.shopify.com/s/files/1/1021/3369/4769/files/076765bf-30d1-486c-bb80-191c117ff311.jpg",
+              imageAlt: "Quick Strap Installation"
             },
             {
               title: "Fits Most Cars, Utes & SUVs",
               description: "Designed for Australian driving conditions — perfect for daily commutes, school runs, long road trips, and work utes.",
               meta: "Universal AU Fit",
               href: "#pricing-line-columns",
-              imageSrc: "https://img.b2bpic.net/free-photo/moving-backwards-ute-girl-with-black-hair-trying-her-brand-new-expensive-car-automobile-salon_146671-16083.jpg",
-              imageAlt: "Ute and car summer driving"
+              imageSrc: "https://cdn.shopify.com/s/files/1/1021/3369/4769/files/0506712b-e756-461e-a6db-9b24a683bb1d.jpg",
+              imageAlt: "Fits Cars Utes and SUVs"
             }
           ]}
           viewText="Order Now"
@@ -321,7 +327,7 @@ export default function HomePage() {
           ]}
           cta={{
             text: "Buy 1 Seat — A$159",
-            href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796151836977:1"
+            href: "https://calmcruise.store/products/ventilated-seat-cover"
           }}
         />
       </div>

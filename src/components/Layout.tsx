@@ -44,7 +44,7 @@ export default function Layout() {
           ]}
           cta={{
             text: "Buy 1 Seat — A$159",
-            href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796151836977:1"
+            href: "https://calmcruise.store/products/ventilated-seat-cover"
           }}
           socials={[]}
         />
@@ -57,23 +57,27 @@ export default function Layout() {
           brand="CalmCruise"
           columns={[
             {
-              title: "Shop Covers",
+              title: "Shop Covers & Add-ons",
               links: [
                 {
                   text: "1 Seat Cover — A$159",
-                  href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796151836977:1"
+                  href: "https://calmcruise.store/products/ventilated-seat-cover"
                 },
                 {
                   text: "2 Seats Cover — A$289 (Save A$29)",
-                  href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796151869745:1"
+                  href: "https://calmcruise.store/products/ventilated-seat-cover"
                 },
                 {
-                  text: "Summer Add-ons",
-                  href: "#services"
+                  text: "Memory Foam Headrest Pillow — A$49.95",
+                  href: "https://calmcruise.store/products/memory-foam-headrest-pillow"
                 },
                 {
-                  text: "Ventilated Features",
-                  href: "#features"
+                  text: "Seat Gap Organiser — A$59.95",
+                  href: "https://calmcruise.store/products/seat-gap-organiser"
+                },
+                {
+                  text: "Record Player Vent Diffuser — A$34.95",
+                  href: "https://calmcruise.store/products/record-player-vent-diffuser"
                 }
               ]
             },
@@ -142,7 +146,7 @@ export default function Layout() {
           </div>
         </div>
         <a
-          href="https://m64y-y75gyx-9u.myshopify.com/cart/57796151836977:1"
+          href="https://calmcruise.store/products/ventilated-seat-cover"
           className="btn-primary py-2.5 px-4 text-xs font-bold bg-sky-600 hover:bg-sky-500 text-white rounded shadow-md shrink-0"
         >
           Buy Now — A$159
