@@ -28,6 +28,12 @@ type Button = { text: string; href: string };
 
 type Stat = { value: string; label: string };
 
+type InstallStep = {
+  step: string;
+  title: string;
+  desc: string;
+};
+
 type HeroStatsTakeoverProps = {
   title: string;
   description?: string;
@@ -37,12 +43,21 @@ type HeroStatsTakeoverProps = {
   highlight?: { label: string; value?: string; date?: string };
   primaryButton?: Button;
   secondaryButton?: Button;
+  trustBarText?: string;
+  installSteps?: InstallStep[];
   loader?: boolean;
   ariaLabel?: string;
   className?: string;
 };
 
 const pad = (value: number) => String(value).padStart(2, "0");
+
+const DEFAULT_INSTALL_STEPS: InstallStep[] = [
+  { step: "01", title: "Straps on in 2 mins", desc: "No tools or removal needed. Secures over headrest & seat base." },
+  { step: "02", title: "Plug 12V Socket", desc: "Plugs straight into your car or ute socket for immediate power." },
+  { step: "03", title: "Dual Fan Airflow", desc: "Built-in fans in seat and backrest pull cool air where you sweat." },
+  { step: "04", title: "Fits Cars, Utes & SUVs", desc: "Universal fit designed specifically for Australian conditions." }
+];
 
 const HeroStatsTakeover = ({
   title,
@@ -53,6 +68,8 @@ const HeroStatsTakeover = ({
   highlight,
   primaryButton,
   secondaryButton,
+  trustBarText = "Free tracked shipping Australia-wide · 30-day returns · Secure checkout",
+  installSteps = DEFAULT_INSTALL_STEPS,
   loader = true,
   ariaLabel,
   className,
@@ -63,6 +80,7 @@ const HeroStatsTakeover = ({
   const lenis = useLenis();
   const play = loader && !reduce;
   const [loading, setLoading] = useState(play);
+  const [activeStep, setActiveStep] = useState(0);
   const [left, setLeft] = useState<string | null>(null);
   const count = useMotionValue(0);
   const countText = useTransform(count, (v) => pad(Math.round(v)));
@@ -231,23 +249,75 @@ const HeroStatsTakeover = ({
               </div>
             )}
             {hasButtons && (
-              <motion.div
-                initial={reduce ? false : { opacity: 0, y: "1rem" }}
-                animate={{ opacity: 1, y: "0rem" }}
-                transition={{ duration: 0.7, ease: expoOut, delay: textAt + 0.4 }}
-                className="flex flex-wrap gap-[0.75rem]"
-              >
-                {primaryButton && (
-                  <a href={primaryButton.href} className="btn-primary group">
-                    <NickhoRollLabel text={primaryButton.text} />
-                  </a>
+              <div className="flex flex-col gap-3">
+                <motion.div
+                  initial={reduce ? false : { opacity: 0, y: "1rem" }}
+                  animate={{ opacity: 1, y: "0rem" }}
+                  transition={{ duration: 0.7, ease: expoOut, delay: textAt + 0.4 }}
+                  className="flex flex-wrap gap-[0.75rem]"
+                >
+                  {primaryButton && (
+                    <a href={primaryButton.href} className="btn-primary group">
+                      <NickhoRollLabel text={primaryButton.text} />
+                    </a>
+                  )}
+                  {secondaryButton && (
+                    <a href={secondaryButton.href} className="btn-secondary group">
+                      <NickhoRollLabel text={secondaryButton.text} />
+                    </a>
+                  )}
+                </motion.div>
+
+                {trustBarText && (
+                  <motion.p
+                    initial={reduce ? false : { opacity: 0 }}
+                    animate={{ opacity: 1 }}
+                    transition={{ duration: 0.6, ease: expoOut, delay: textAt + 0.5 }}
+                    className="text-xs text-sky-200/90 font-medium leading-relaxed tracking-wide"
+                  >
+                    {trustBarText}
+                  </motion.p>
                 )}
-                {secondaryButton && (
-                  <a href={secondaryButton.href} className="btn-secondary group">
-                    <NickhoRollLabel text={secondaryButton.text} />
-                  </a>
+
+                {installSteps && installSteps.length > 0 && (
+                  <motion.div
+                    initial={reduce ? false : { opacity: 0, y: "0.75rem" }}
+                    animate={{ opacity: 1, y: "0rem" }}
+                    transition={{ duration: 0.7, ease: expoOut, delay: textAt + 0.55 }}
+                    className="rounded-xl border border-sky-400/25 bg-slate-900/80 p-3.5 backdrop-blur-md"
+                  >
+                    <div className="flex items-center justify-between border-b border-sky-500/20 pb-2 mb-2.5">
+                      <span className="text-[11px] font-bold uppercase tracking-wider text-sky-300">
+                        2-Minute Tool-Free Install & Setup
+                      </span>
+                      <div className="flex items-center gap-1.5">
+                        {installSteps.map((_, idx) => (
+                          <button
+                            key={idx}
+                            type="button"
+                            onClick={() => setActiveStep(idx)}
+                            className={`h-1.5 rounded-full transition-all duration-300 ${activeStep === idx ? "w-5 bg-sky-400" : "w-1.5 bg-slate-600"}`}
+                            aria-label={`Go to install step ${idx + 1}`}
+                          />
+                        ))}
+                      </div>
+                    </div>
+                    <div className="flex items-start gap-3">
+                      <span className="flex size-6 shrink-0 items-center justify-center rounded bg-sky-500/30 text-[11px] font-bold text-sky-200 border border-sky-400/30">
+                        {installSteps[activeStep].step}
+                      </span>
+                      <div>
+                        <h4 className="font-semibold text-white text-xs">
+                          {installSteps[activeStep].title}
+                        </h4>
+                        <p className="text-[11px] text-slate-300 leading-snug mt-0.5">
+                          {installSteps[activeStep].desc}
+                        </p>
+                      </div>
+                    </div>
+                  </motion.div>
                 )}
-              </motion.div>
+              </div>
             )}
           </div>
 

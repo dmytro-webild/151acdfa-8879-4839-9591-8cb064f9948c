@@ -4,17 +4,17 @@ import FooterColumnLines from "@/components/sections/footer/FooterColumnLines";
 
 export default function Layout() {
   return (
-    <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="yellow" data-card="plain" data-pattern="columns">
+    <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground pb-16 md:pb-0" data-button="yellow" data-card="plain" data-pattern="columns">
       <header data-webild-section="Header">
         <NavbarYellowTile
-          brand="CoolDrive Aus"
+          brand="CalmCruise"
           navItems={[
             {
               name: "Home",
               href: "#home"
             },
             {
-              name: "Packages",
+              name: "Seat Packages",
               href: "#pricing-line-columns"
             },
             {
@@ -23,27 +23,30 @@ export default function Layout() {
             },
             {
               name: "Features",
-              href: "#social-proof-chequer-board-1"
+              href: "#features"
+            },
+            {
+              name: "Shipping",
+              href: "#shipping-policy"
+            },
+            {
+              name: "Returns",
+              href: "#returns-policy"
             },
             {
               name: "FAQ",
               href: "#faq-highlight-rows"
+            },
+            {
+              name: "Contact",
+              href: "#contact"
             }
           ]}
           cta={{
-            text: "Shop Covers",
-            href: "#pricing-line-columns"
+            text: "Buy 1 Seat — A$159",
+            href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796151836977:1"
           }}
-          socials={[
-            {
-              text: "Instagram",
-              href: "#"
-            },
-            {
-              text: "Facebook",
-              href: "#"
-            }
-          ]}
+          socials={[]}
         />
       </header>
       <main className="flex-grow" data-button="yellow" data-card="plain" data-pattern="columns">
@@ -51,68 +54,100 @@ export default function Layout() {
       </main>
       <footer data-webild-section="Footer" data-section="footer">
         <FooterColumnLines
-          brand="CoolDrive Aus"
+          brand="CalmCruise"
           columns={[
             {
-              title: "Shop",
+              title: "Shop Covers",
               links: [
                 {
-                  text: "Seat Covers",
-                  href: "#pricing-line-columns"
+                  text: "1 Seat Cover — A$159",
+                  href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796151836977:1"
+                },
+                {
+                  text: "2 Seats Cover — A$289 (Save A$29)",
+                  href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796151869745:1"
                 },
                 {
                   text: "Summer Add-ons",
                   href: "#services"
                 },
                 {
-                  text: "Why CoolDrive",
-                  href: "#social-proof-chequer-board-1"
-                },
-                {
-                  text: "FAQs",
-                  href: "#faq-highlight-rows"
+                  text: "Ventilated Features",
+                  href: "#features"
                 }
               ]
             },
             {
-              title: "Support",
+              title: "Store Policies",
               links: [
+                {
+                  text: "Shipping Policy",
+                  href: "#shipping-policy"
+                },
+                {
+                  text: "Returns & Refund Guarantee",
+                  href: "#returns-policy"
+                },
+                {
+                  text: "Frequently Asked Questions",
+                  href: "#faq-highlight-rows"
+                },
                 {
                   text: "Contact Support",
                   href: "#contact"
-                },
-                {
-                  text: "Customer Reviews",
-                  href: "#testimonial-highlight-skip"
                 }
               ]
             },
             {
-              title: "Contact",
+              title: "Contact & Info",
               links: [
                 {
-                  text: "hello@cooldrive.com.au",
-                  href: "mailto:hello@cooldrive.com.au"
+                  text: "tarikoorloff1@gmail.com",
+                  href: "mailto:tarikoorloff1@gmail.com"
                 },
                 {
-                  text: "+61 8 7100 8920",
-                  href: "tel:+61871008920"
+                  text: "Australia-Wide Tracked Shipping",
+                  href: "#shipping-policy"
+                },
+                {
+                  text: "30-Day Money Back Guarantee",
+                  href: "#returns-policy"
                 }
               ]
             }
           ]}
           credit={{
-            text: "© 2026 CoolDrive Aus. All rights reserved.",
+            text: "© 2026 CalmCruise Australia. All prices in AUD.",
             href: "#home"
           }}
           legalLinks={[
             {
-              text: "Privacy policy",
-              href: "#"
+              text: "Shipping Policy",
+              href: "#shipping-policy"
+            },
+            {
+              text: "Returns Policy",
+              href: "#returns-policy"
             }
           ]}
         />
       </footer>
+
+      {/* Sticky Mobile "Buy Now — A$159" Button */}
+      <div className="fixed bottom-0 inset-x-0 z-50 p-3 bg-slate-900/95 backdrop-blur border-t border-sky-400/30 md:hidden flex items-center justify-between shadow-2xl">
+        <div className="min-w-0 pr-2">
+          <div className="text-[10px] text-sky-300 font-bold uppercase tracking-wider truncate">CalmCruise™ Ventilated Seat Cover</div>
+          <div className="text-white font-extrabold text-sm flex items-center gap-1.5">
+            A$159 <span className="text-[10px] text-sky-200 font-normal">Free AU Tracked Shipping</span>
+          </div>
+        </div>
+        <a
+          href="https://m64y-y75gyx-9u.myshopify.com/cart/57796151836977:1"
+          className="btn-primary py-2.5 px-4 text-xs font-bold bg-sky-600 hover:bg-sky-500 text-white rounded shadow-md shrink-0"
+        >
+          Buy Now — A$159
+        </a>
+      </div>
     </div>
   );
 }
