@@ -12,6 +12,7 @@ export default function HomePage() {
     <>
       <div id="home" data-webild-section="HeroStatsTakeover" data-webild-section-id="HeroStatsTakeover-1" data-section="home">
         <HeroStatsTakeover
+          loader={false}
           title="No more sweaty back after a drive."
           description="Built-in fans in the seat and backrest pull air through the seat, so the parts of you touching the seat stay dry, even after the car has been baking in the sun."
           stats={[]}
@@ -107,8 +108,8 @@ export default function HomePage() {
               title: "Memory Foam Headrest Pillow",
               price: "A$49.95",
               description: "Ergonomic memory foam neck support wrapped in breathable cooling mesh fabric to relieve neck strain.",
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-pregnant-woman-laying-home_23-2150232885.jpg",
-              imageAlt: "Memory foam pillow support",
+              imageSrc: "https://img.b2bpic.net/free-photo/black-interior-details-modern-luxury-car_181624-33049.jpg",
+              imageAlt: "Memory foam pillow support for car seat headrest",
               badge: "Summer Comfort",
               cta: {
                 text: "Buy Pillow — A$49.95",
@@ -119,8 +120,8 @@ export default function HomePage() {
               title: "Seat Gap Organiser",
               price: "A$59.95",
               description: "Stops phones, coins, and keys from slipping down the seat gap while providing handy bottle holders.",
-              imageSrc: "https://img.b2bpic.net/free-photo/luggage-seen-from-rear-car-window_23-2150934350.jpg",
-              imageAlt: "Car seat storage organiser",
+              imageSrc: "https://img.b2bpic.net/free-photo/beige-interior-decoration-luxurious-car_181624-25274.jpg",
+              imageAlt: "Car seat storage organiser between front seats",
               badge: "Cabin Essential",
               cta: {
                 text: "Buy Organiser — A$59.95",
@@ -131,8 +132,8 @@ export default function HomePage() {
               title: "Record Player Vent Diffuser",
               price: "A$34.95",
               description: "Retro turntable diffuser that spins with your car's AC airflow to keep your interior smelling crisp.",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-care-dusting_23-2149172887.jpg",
-              imageAlt: "Record player vent diffuser",
+              imageSrc: "https://img.b2bpic.net/free-photo/person-traveling-by-electric-car_23-2149362849.jpg",
+              imageAlt: "Record player vent diffuser on car AC vent",
               badge: "Popular Gift",
               cta: {
                 text: "Buy Diffuser — A$34.95",
