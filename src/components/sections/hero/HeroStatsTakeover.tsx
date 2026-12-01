@@ -40,6 +40,7 @@ type HeroStatsTakeoverProps = {
   stats?: Stat[];
   imageSrc: string;
   imageAlt?: string;
+  galleryImages?: string[];
   highlight?: { label: string; value?: string; date?: string };
   primaryButton?: Button;
   secondaryButton?: Button;
@@ -65,6 +66,7 @@ const HeroStatsTakeover = ({
   stats = [],
   imageSrc,
   imageAlt = "",
+  galleryImages,
   highlight,
   primaryButton,
   secondaryButton,
@@ -81,9 +83,14 @@ const HeroStatsTakeover = ({
   const play = loader && !reduce;
   const [loading, setLoading] = useState(play);
   const [activeStep, setActiveStep] = useState(0);
+  const [activeImage, setActiveImage] = useState(imageSrc);
   const [left, setLeft] = useState<string | null>(null);
   const count = useMotionValue(0);
   const countText = useTransform(count, (v) => pad(Math.round(v)));
+
+  useEffect(() => {
+    setActiveImage(imageSrc);
+  }, [imageSrc]);
 
   const { scrollYProgress } = useScroll({ target: sectionRef, offset: ["start start", "end start"] });
   const photoY = useTransform(scrollYProgress, [0, 1], ["0%", "35%"]);
@@ -201,8 +208,8 @@ const HeroStatsTakeover = ({
           transition={{ duration: 1.3, ease: expoOut, delay: base }}
           className="relative size-full [--brush:clamp(9rem,15vw,15rem)]"
         >
-          <Media src={imageSrc} alt="" decoding="async" fetchPriority="high" className="absolute inset-0 size-full object-cover lg:brightness-[0.92] lg:grayscale" />
-          <Media ref={colourRef} src={imageSrc} alt="" decoding="async" className="absolute inset-0 hidden size-full object-cover lg:block" />
+          <Media src={activeImage} alt="" decoding="async" fetchPriority="high" className="absolute inset-0 size-full object-cover lg:brightness-[0.92] lg:grayscale" />
+          <Media ref={colourRef} src={activeImage} alt="" decoding="async" className="absolute inset-0 hidden size-full object-cover lg:block" />
         </motion.div>
       </motion.div>
       {imageAlt && <p className="sr-only">{imageAlt}</p>}
@@ -314,6 +321,35 @@ const HeroStatsTakeover = ({
                           {installSteps[activeStep].desc}
                         </p>
                       </div>
+                    </div>
+                  </motion.div>
+                )}
+
+                {galleryImages && galleryImages.length > 0 && (
+                  <motion.div
+                    initial={reduce ? false : { opacity: 0, y: "0.5rem" }}
+                    animate={{ opacity: 1, y: "0rem" }}
+                    transition={{ duration: 0.6, ease: expoOut, delay: textAt + 0.6 }}
+                    className="flex flex-col gap-1.5 pt-1"
+                  >
+                    <span className="text-[10px] font-bold uppercase tracking-wider text-sky-300">
+                      Product Photos Gallery (Click to preview)
+                    </span>
+                    <div className="flex items-center gap-2">
+                      {galleryImages.map((img, idx) => (
+                        <button
+                          key={idx}
+                          type="button"
+                          onClick={() => setActiveImage(img)}
+                          className={cn(
+                            "relative size-12 overflow-hidden rounded-md border-2 transition-all duration-200 focus:outline-none",
+                            activeImage === img ? "border-sky-400 ring-2 ring-sky-400/50 scale-105" : "border-white/20 opacity-70 hover:opacity-100"
+                          )}
+                          aria-label={`View product photo ${idx + 1}`}
+                        >
+                          <img src={img} alt={`Ventilated seat cover photo ${idx + 1}`} className="size-full object-cover" />
+                        </button>
+                      ))}
                     </div>
                   </motion.div>
                 )}
