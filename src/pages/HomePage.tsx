@@ -16,7 +16,7 @@ export default function HomePage() {
           title="No more sweaty back after a drive."
           description="Built-in fans in the seat and backrest pull air through the seat, so the parts of you touching the seat stay dry, even after the car has been baking in the sun."
           stats={[]}
-          imageSrc="https://img.b2bpic.net/free-photo/beige-interior-decoration-luxurious-car_181624-25274.jpg"
+          imageSrc="https://img.b2bpic.net/free-photo/beige-interior-decoration-luxurious-car_181624-25274.jpg?_wi=1"
           imageAlt="CalmCruise Ventilated Seat Cover in modern car interior"
           primaryButton={{
             text: "Buy 1 Seat — A$159",
@@ -108,7 +108,7 @@ export default function HomePage() {
               title: "Memory Foam Headrest Pillow",
               price: "A$49.95",
               description: "Ergonomic memory foam neck support wrapped in breathable cooling mesh fabric to relieve neck strain.",
-              imageSrc: "https://img.b2bpic.net/free-photo/black-interior-details-modern-luxury-car_181624-33049.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/black-interior-details-modern-luxury-car_181624-33049.jpg?_wi=1",
               imageAlt: "Memory foam pillow support for car seat headrest",
               badge: "Summer Comfort",
               cta: {
@@ -120,7 +120,7 @@ export default function HomePage() {
               title: "Seat Gap Organiser",
               price: "A$59.95",
               description: "Stops phones, coins, and keys from slipping down the seat gap while providing handy bottle holders.",
-              imageSrc: "https://img.b2bpic.net/free-photo/beige-interior-decoration-luxurious-car_181624-25274.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/beige-interior-decoration-luxurious-car_181624-25274.jpg?_wi=2",
               imageAlt: "Car seat storage organiser between front seats",
               badge: "Cabin Essential",
               cta: {
@@ -132,7 +132,7 @@ export default function HomePage() {
               title: "Record Player Vent Diffuser",
               price: "A$34.95",
               description: "Retro turntable diffuser that spins with your car's AC airflow to keep your interior smelling crisp.",
-              imageSrc: "https://img.b2bpic.net/free-photo/person-traveling-by-electric-car_23-2149362849.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/person-traveling-by-electric-car_23-2149362849.jpg?_wi=1",
               imageAlt: "Record player vent diffuser on car AC vent",
               badge: "Popular Gift",
               cta: {
@@ -161,7 +161,7 @@ export default function HomePage() {
               description: "Plugs straight into your vehicle's 12V socket. No installation tools or wiring needed.",
               meta: "Plug & Play",
               href: "#pricing-line-columns",
-              imageSrc: "https://img.b2bpic.net/free-photo/black-interior-details-modern-luxury-car_181624-33049.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/black-interior-details-modern-luxury-car_181624-33049.jpg?_wi=2",
               imageAlt: "Car interior seats"
             },
             {
@@ -169,7 +169,7 @@ export default function HomePage() {
               description: "Quick-strap system secures over headrests and seat bases. Stays put on leather or cloth seats.",
               meta: "2-Min Setup",
               href: "#pricing-line-columns",
-              imageSrc: "https://img.b2bpic.net/free-photo/person-traveling-by-electric-car_23-2149362849.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/person-traveling-by-electric-car_23-2149362849.jpg?_wi=2",
               imageAlt: "Driving with seat cover"
             },
             {
