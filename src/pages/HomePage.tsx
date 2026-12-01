@@ -1,5 +1,6 @@
 import HeroStatsTakeover from "@/components/sections/hero/HeroStatsTakeover";
 import PricingLineColumns from "@/components/sections/pricing/PricingLineColumns";
+import AddonsGrid from "@/components/sections/features/AddonsGrid";
 import FeaturesRideAlongRows from "@/components/sections/features/FeaturesRideAlongRows";
 import TestimonialHighlightSkip from "@/components/sections/testimonial/TestimonialHighlightSkip";
 import FaqHighlightRows from "@/components/sections/faq/FaqHighlightRows";
@@ -29,18 +30,18 @@ export default function HomePage() {
 
       <div id="pricing-line-columns" data-webild-section="PricingLineColumns" data-webild-section-id="PricingLineColumns-1" data-section="pricing-line-columns">
         <PricingLineColumns
-          title="Pick your setup"
+          title="Pick your seat package"
           ariaLabel="Car seat cover pricing options"
           items={[
             {
               name: "1 Seat",
               price: "A$159",
-              description: "Single seat coverage engineered for your daily Aussie commute.",
+              description: "Single driver seat coverage engineered for Australia's scorching summer heat.",
               features: [
-                "Breathable airflow mesh",
-                "Heat-resistant inner layer",
-                "Non-slip grip backing",
-                "Universal fit for Australian seats"
+                "3D breathable airflow mesh matrix",
+                "Heat-blocking UV barrier layer",
+                "Non-slip silicone grip backing",
+                "Universal fit for sedans, SUVs & utes"
               ],
               cta: {
                 text: "Buy 1 Seat",
@@ -49,14 +50,15 @@ export default function HomePage() {
               featured: false
             },
             {
-              name: "2 Seats Package",
+              name: "2 Seats (Driver + Passenger)",
               price: "A$289",
-              description: "Best value, save A$29 with complete driver and passenger seat coverage.",
+              label: "Best value — save A$29",
+              description: "Complete front seat protection for both driver and passenger.",
               features: [
-                "Full front seat pair",
-                "Breathable airflow mesh",
-                "Heat-resistant inner layer",
-                "Fast local Perth dispatch"
+                "Full driver + passenger seat pair",
+                "3D breathable airflow mesh matrix",
+                "Heat-blocking UV barrier layer",
+                "Fast local Australian dispatch"
               ],
               cta: {
                 text: "Buy 2 Seats",
@@ -68,39 +70,60 @@ export default function HomePage() {
         />
       </div>
 
-      <div id="services" data-webild-section="FeaturesRideAlongRows" data-webild-section-id="FeaturesRideAlongRows-1" data-section="services" data-scene>
-        <FeaturesRideAlongRows
-          title="Add to your summer drive"
+      <div id="services" data-webild-section="AddonsGrid" data-webild-section-id="AddonsGrid-1" data-section="services">
+        <AddonsGrid
+          title="Summer drive add-ons"
+          description="Essential cabin accessories built to keep your vehicle organised, comfortable, and fresh during hot Australian summer heat."
           items={[
             {
               title: "Memory Foam Headrest Pillow",
-              description: "Supportive memory foam neck pillow wrapped in breathable cooling mesh.",
-              meta: "A$49.95",
-              href: "#services",
+              price: "A$49.95",
+              description: "Ergonomic memory foam neck support wrapped in breathable cooling mesh fabric to relieve neck strain.",
               imageSrc: "https://img.b2bpic.net/free-photo/top-view-pregnant-woman-laying-home_23-2150232885.jpg",
-              imageAlt: "Top view pregnant woman laying at home"
+              imageAlt: "Memory foam pillow support",
+              badge: "Summer Comfort",
+              cta: {
+                text: "Buy Pillow — A$49.95",
+                href: "#contact"
+              }
             },
             {
               title: "Seat Gap Organiser",
-              description: "Stops phones and keys from dropping while keeping drinks instantly accessible.",
-              meta: "A$59.95",
-              href: "#services",
+              price: "A$59.95",
+              description: "Stops phones, coins, and keys from slipping down the seat gap while providing handy bottle holders.",
               imageSrc: "https://img.b2bpic.net/free-photo/luggage-seen-from-rear-car-window_23-2150934350.jpg",
-              imageAlt: "car interior with bag and bottle"
+              imageAlt: "Car seat storage organiser",
+              badge: "Cabin Essential",
+              cta: {
+                text: "Buy Organiser — A$59.95",
+                href: "#contact"
+              }
             },
             {
               title: "Record Player Vent Diffuser",
-              description: "Miniature turntable air vent diffuser that spins and freshens your interior.",
-              meta: "A$34.95",
-              href: "#services",
+              price: "A$34.95",
+              description: "Retro turntable diffuser that spins with your car's AC airflow to keep your interior smelling crisp.",
               imageSrc: "https://img.b2bpic.net/free-photo/close-up-car-care-dusting_23-2149172887.jpg",
-              imageAlt: "hand vacuuming car seat"
-            },
+              imageAlt: "Record player vent diffuser",
+              badge: "Popular Gift",
+              cta: {
+                text: "Buy Diffuser — A$34.95",
+                href: "#contact"
+              }
+            }
+          ]}
+        />
+      </div>
+
+      <div id="features" data-webild-section="FeaturesRideAlongRows" data-webild-section-id="FeaturesRideAlongRows-1" data-section="features" data-scene>
+        <FeaturesRideAlongRows
+          title="Engineered for heat relief"
+          items={[
             {
               title: "Airflow Mesh Fabric",
-              description: "3D open weave structure allows air to circulate freely under your back.",
+              description: "3D open weave structure allows air to circulate freely behind your back and legs.",
               meta: "Cooling Tech",
-              href: "#services",
+              href: "#features",
               imageSrc: "https://img.b2bpic.net/free-photo/close-up-perforated-fabric_23-2149894419.jpg",
               imageAlt: "Close up on perforated fabric"
             },
@@ -108,12 +131,12 @@ export default function HomePage() {
               title: "Universal Australian Fit",
               description: "Secures effortlessly around headrests and seat bases for sedans, SUVs, and utes.",
               meta: "Easy Setup",
-              href: "#services",
+              href: "#features",
               imageSrc: "https://img.b2bpic.net/free-photo/black-interior-details-modern-luxury-car_181624-33049.jpg",
               imageAlt: "empty luxury car leather seats"
             }
           ]}
-          viewText="View"
+          viewText="Explore"
         />
       </div>
 
