@@ -80,7 +80,7 @@ export default function HomePage() {
                 "Free tracked shipping Australia-wide"
               ],
               cta: {
-                text: "Buy 1 Seat — A$159",
+                text: "Buy 1 Seat — A$129",
                 href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796151836977:1"
               },
               featured: false
@@ -100,7 +100,7 @@ export default function HomePage() {
                 "Free tracked shipping Australia-wide"
               ],
               cta: {
-                text: "Buy 2 Seats — A$289",
+                text: "Buy 2 Seats — A$229",
                 href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796151869745:1"
               },
               featured: true
