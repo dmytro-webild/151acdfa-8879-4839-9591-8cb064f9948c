@@ -330,7 +330,7 @@ export default function HomePage() {
             }
           ]}
           cta={{
-            text: "Buy 1 Seat — A$159",
+            text: "Buy 1 Seat — A$129",
             href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796151836977:1"
           }}
         />

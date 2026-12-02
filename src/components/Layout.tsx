@@ -43,7 +43,7 @@ export default function Layout() {
             }
           ]}
           cta={{
-            text: "Buy 1 Seat — A$159",
+            text: "Buy 1 Seat — A$129",
             href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796151836977:1"
           }}
           socials={[]}
@@ -64,11 +64,11 @@ export default function Layout() {
                   href: "/products/ventilated-seat-cover"
                 },
                 {
-                  text: "1 Seat Cover — A$159",
+                  text: "1 Seat Cover — A$129",
                   href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796151836977:1"
                 },
                 {
-                  text: "2 Seats Cover — A$289 (Save A$29)",
+                  text: "2 Seats Cover — A$229 (Save A$29)",
                   href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796151869745:1"
                 },
                 {
@@ -141,19 +141,19 @@ export default function Layout() {
         />
       </footer>
 
-      {/* Sticky Mobile "Buy Now — A$159" Button */}
+      {/* Sticky Mobile "Buy Now — A$129" Button */}
       <div className="fixed bottom-0 inset-x-0 z-50 p-3 bg-slate-900/95 backdrop-blur border-t border-sky-400/30 md:hidden flex items-center justify-between shadow-2xl">
         <div className="min-w-0 pr-2">
           <div className="text-[10px] text-sky-300 font-bold uppercase tracking-wider truncate">CalmCruise™ Ventilated Seat Cover</div>
           <div className="text-white font-extrabold text-sm flex items-center gap-1.5">
-            A$159 <span className="text-[10px] text-sky-200 font-normal">Free AU Tracked Shipping</span>
+            A$129 <span className="text-[10px] text-sky-200 font-normal">Free AU Tracked Shipping</span>
           </div>
         </div>
         <a
           href="https://m64y-y75gyx-9u.myshopify.com/cart/57796151836977:1"
           className="btn-primary py-2.5 px-4 text-xs font-bold bg-sky-600 hover:bg-sky-500 text-white rounded shadow-md shrink-0"
         >
-          Buy Now — A$159
+          Buy Now — A$129
         </a>
       </div>
     </div>
