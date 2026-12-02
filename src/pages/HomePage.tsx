@@ -25,11 +25,11 @@ export default function HomePage() {
             "https://cdn.shopify.com/s/files/1/1021/3369/4769/files/0506712b-e756-461e-a6db-9b24a683bb1d.jpg"
           ]}
           primaryButton={{
-            text: "Buy 1 Seat — A$159",
+            text: "Buy 1 Seat — A$129",
             href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796151836977:1"
           }}
           secondaryButton={{
-            text: "Buy 2 Seats — A$289",
+            text: "Buy 2 Seats — A$229",
             href: "https://m64y-y75gyx-9u.myshopify.com/cart/57796151869745:1"
           }}
           productPageLink={{
@@ -69,7 +69,7 @@ export default function HomePage() {
           items={[
             {
               name: "1 Seat",
-              price: "A$159",
+              price: "A$129",
               description: "Single CalmCruise™ Ventilated Seat Cover for driver comfort during hot Australian summers.",
               features: [
                 "Built-in fans in seat and backrest move air where you sweat",
