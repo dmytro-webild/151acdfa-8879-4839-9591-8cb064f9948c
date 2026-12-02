@@ -32,21 +32,21 @@ const ADDONS = [
     title: "CalmCruise Memory Foam Headrest Pillow",
     price: "A$49.95",
     description: "Ergonomic memory foam neck support wrapped in breathable cooling mesh fabric.",
-    imageSrc: "https://cdn.shopify.com/s/files/1/1021/3369/4769/files/87e8e7ae-dad7-4bd6-a052-a338e7a1bbf8.png",
+    imageSrc: "https://cdn.shopify.com/s/files/1/1021/3369/4769/files/87e8e7ae-dad7-4bd6-a052-a338e7a1bbf8.png?_wi=2",
     checkoutUrl: "https://m64y-y75gyx-9u.myshopify.com/cart/57796535288113:1"
   },
   {
     title: "CalmCruise Seat Gap Organiser (Driver + Passenger)",
     price: "A$59.95",
     description: "Stops phones, coins, and keys from slipping down seat gaps with built-in bottle holders.",
-    imageSrc: "https://cdn.shopify.com/s/files/1/1021/3369/4769/files/88980af9-928c-4da7-89f4-22519ee23877.jpg",
+    imageSrc: "https://cdn.shopify.com/s/files/1/1021/3369/4769/files/88980af9-928c-4da7-89f4-22519ee23877.jpg?_wi=2",
     checkoutUrl: "https://m64y-y75gyx-9u.myshopify.com/cart/57796535419185:1"
   },
   {
     title: "CalmCruise Record Player Vent Diffuser",
     price: "A$34.95",
     description: "Retro turntable vent diffuser that spins with AC airflow to keep your vehicle smelling fresh.",
-    imageSrc: "https://cdn.shopify.com/s/files/1/1021/3369/4769/files/1617529925100.jpg",
+    imageSrc: "https://cdn.shopify.com/s/files/1/1021/3369/4769/files/1617529925100.jpg?_wi=2",
     checkoutUrl: "https://m64y-y75gyx-9u.myshopify.com/cart/57796535550257:1"
   }
 ];
