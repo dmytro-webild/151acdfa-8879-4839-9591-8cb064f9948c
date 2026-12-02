@@ -87,7 +87,7 @@ export default function HomePage() {
             },
             {
               name: "2 Seats (Driver + Passenger)",
-              price: "A$289",
+              price: "A$229",
               label: "Best value — save A$29",
               description: "Complete front seat pair protection so both driver and passenger stay cool and dry.",
               features: [
