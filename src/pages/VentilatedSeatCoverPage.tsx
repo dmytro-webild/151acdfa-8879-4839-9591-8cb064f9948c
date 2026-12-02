@@ -12,7 +12,7 @@ const PACKAGES = [
   {
     id: "1-seat",
     name: "1 Seat Cover",
-    price: "A$159",
+    price: "A$129",
     savings: null,
     checkoutUrl: "https://m64y-y75gyx-9u.myshopify.com/cart/57796151836977:1",
     desc: "Single ventilated seat cover for driver comfort."
@@ -20,7 +20,7 @@ const PACKAGES = [
   {
     id: "2-seats",
     name: "2 Seats (Driver + Passenger)",
-    price: "A$289",
+    price: "A$229",
     savings: "Save A$29 — Best Value",
     checkoutUrl: "https://m64y-y75gyx-9u.myshopify.com/cart/57796151869745:1",
     desc: "Complete pair for both front seats."
