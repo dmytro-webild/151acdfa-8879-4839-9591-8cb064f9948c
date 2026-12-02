@@ -118,7 +118,7 @@ export default function HomePage() {
               title: "CalmCruise Memory Foam Headrest Pillow",
               price: "A$49.95",
               description: "Ergonomic memory foam neck support wrapped in breathable cooling mesh fabric to relieve neck strain.",
-              imageSrc: "https://cdn.shopify.com/s/files/1/1021/3369/4769/files/87e8e7ae-dad7-4bd6-a052-a338e7a1bbf8.png",
+              imageSrc: "https://cdn.shopify.com/s/files/1/1021/3369/4769/files/87e8e7ae-dad7-4bd6-a052-a338e7a1bbf8.png?_wi=1",
               imageAlt: "CalmCruise Memory Foam Headrest Pillow",
               badge: "Summer Comfort",
               cta: {
@@ -130,7 +130,7 @@ export default function HomePage() {
               title: "CalmCruise Seat Gap Organiser (Driver + Passenger)",
               price: "A$59.95",
               description: "Stops phones, coins, and keys from slipping down the seat gap while providing handy bottle holders.",
-              imageSrc: "https://cdn.shopify.com/s/files/1/1021/3369/4769/files/88980af9-928c-4da7-89f4-22519ee23877.jpg",
+              imageSrc: "https://cdn.shopify.com/s/files/1/1021/3369/4769/files/88980af9-928c-4da7-89f4-22519ee23877.jpg?_wi=1",
               imageAlt: "CalmCruise Seat Gap Organiser (Driver + Passenger)",
               badge: "Cabin Essential",
               cta: {
@@ -142,7 +142,7 @@ export default function HomePage() {
               title: "CalmCruise Record Player Vent Diffuser",
               price: "A$34.95",
               description: "Retro turntable diffuser that spins with your car's AC airflow to keep your interior smelling crisp.",
-              imageSrc: "https://cdn.shopify.com/s/files/1/1021/3369/4769/files/1617529925100.jpg",
+              imageSrc: "https://cdn.shopify.com/s/files/1/1021/3369/4769/files/1617529925100.jpg?_wi=1",
               imageAlt: "CalmCruise Record Player Vent Diffuser",
               badge: "Popular Gift",
               cta: {
