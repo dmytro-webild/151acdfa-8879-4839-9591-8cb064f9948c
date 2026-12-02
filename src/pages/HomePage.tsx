@@ -201,7 +201,7 @@ export default function HomePage() {
           <Reveal variant="fade" className="text-center max-w-2xl mx-auto">
             <span className="text-xs font-bold uppercase tracking-widest text-sky-600 mb-2 block">Store Policies</span>
             <h2 className="text-[length:var(--text-h2)] font-heading uppercase text-slate-900">Shipping & Guarantee Policy</h2>
-            <p className="text-sm text-slate-600 mt-2">All orders ship directly within Australia in AUD pricing with tracked delivery.</p>
+            <p className="text-sm text-slate-600 mt-2">Free tracked shipping to every Australian address, priced in AUD.</p>
           </Reveal>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
